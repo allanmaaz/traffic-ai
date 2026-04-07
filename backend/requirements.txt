@@ -1,0 +1,9 @@
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+websockets==12.0
+# Vision dependencies (Optional — not yet supported on Python 3.14)
+# opencv-python-headless==4.9.0.80
+# ultralytics==8.2.0
+# torch (transitively required by ultralytics)
+pydantic==2.7.1
+python-multipart==0.0.9

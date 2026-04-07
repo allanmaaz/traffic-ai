@@ -1,0 +1,22 @@
+# Node.js
+node_modules/
+.npm/
+dist/
+build/
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.venv/
+.pytest_cache/
+
+# Mac OS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
